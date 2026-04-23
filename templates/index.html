@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game</title>
+    <!-- Link to minimal CSS for page styling -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Snake Game</h1>
+        <!-- Score display -->
+        <p class="score">Score: <span id="score">0</span></p>
+        <!-- Canvas where the game is drawn -->
+        <canvas id="gameCanvas" width="400" height="400"></canvas>
+        <!-- Game over message (hidden by default) -->
+        <p id="gameOverText" class="game-over hidden">Game Over! Press Space to Restart</p>
+        <!-- Instructions -->
+        <p class="instructions">Use Arrow Keys to Move</p>
+    </div>
+
+    <!-- Game logic -->
+    <script src="{{ url_for('static', filename='js/game.js') }}"></script>
+</body>
+</html>

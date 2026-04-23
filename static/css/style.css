@@ -1,0 +1,51 @@
+/* Minimal styling to center the game and make it look clean */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1a1a1a;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 10px;
+    font-size: 2rem;
+}
+
+.score {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+/* The game canvas with a dark border */
+canvas {
+    background-color: #000000;
+    border: 2px solid #ffffff;
+    display: block;
+    margin: 0 auto;
+}
+
+.game-over {
+    color: #ff4444;
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+
+.hidden {
+    display: none;
+}
+
+.instructions {
+    margin-top: 10px;
+    color: #aaaaaa;
+    font-size: 0.9rem;
+}
